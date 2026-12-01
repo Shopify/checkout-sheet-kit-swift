@@ -737,6 +737,19 @@ if #available(iOS 16.0, *) {
 
 #### Customize wallet options
 
+Accelerated checkout buttons display every available wallet by default. Use `.wallets(_:)` to show a subset or adjust the
+order shoppers see them in.
+
+```swift
+// Display only Shop Pay
+AcceleratedCheckoutButtons(cartID: cartID)
+    .wallets([.shopPay])
+
+// Display Shop Pay first, then Apple Pay
+AcceleratedCheckoutButtons(cartID: cartID)
+    .wallets([.shopPay, .applePay])
+```
+
 If your app offers pickup, show only Shop Pay when the cart contains a pickup-only item or the buyer has selected pickup. For other carts, the example shows both Apple Pay and Shop Pay.
 
 ```swift
