@@ -57,6 +57,7 @@
   - [Customer Account API](#customer-account-api)
 - [Offsite Payments](#offsite-payments)
 - [Accelerated Checkouts](#accelerated-checkouts)
+  - [Limitations](#limitations)
   - [Prerequisites](#prerequisites)
   - [Install the package](#install-the-package)
   - [Configure the integration](#configure-the-integration)
@@ -591,6 +592,10 @@ public func checkoutDidClickLink(url: URL) {
 ## Accelerated Checkouts
 
 Accelerated checkout buttons surface Apple Pay and Shop Pay options earlier in the buyer journey so more orders complete without leaving your app. For an end-to-end walkthrough see the [`ShopifyAcceleratedCheckoutsApp` sample](Samples/ShopifyAcceleratedCheckoutsApp).
+
+### Limitations
+
+Checkout Kit’s Apple Pay button supports shipping. Buyers can’t select store pickup or choose a pickup point in the Apple Pay sheet. If a buyer wants to collect an order, open the full checkout sheet so they can choose a pickup location and complete the purchase.
 
 ### Prerequisites
 
