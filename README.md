@@ -595,7 +595,7 @@ Accelerated checkout buttons surface Apple Pay and Shop Pay options earlier in t
 
 ### Limitations
 
-Buyers can’t choose store pickup or a pickup point in Checkout Kit’s Apple Pay sheet. When a buyer selects pickup in your app, hide the Apple Pay button. To keep the Shop Pay button visible, [set `.wallets([.shopPay])`](#customize-wallet-options). If the buyer needs to choose a pickup location, open the full checkout sheet.
+Buyers can’t select store pickup or a pickup point in Checkout Kit’s Apple Pay sheet. If an item in the cart is available only for pickup, or the buyer selects pickup in your app, hide Apple Pay and keep Shop Pay visible. See [how to choose which wallets to show](#customize-wallet-options). If the buyer needs to select a pickup location, [open the full checkout sheet](#programmatic-usage).
 
 ### Prerequisites
 
@@ -737,17 +737,11 @@ if #available(iOS 16.0, *) {
 
 #### Customize wallet options
 
-Accelerated checkout buttons display every available wallet by default. Use `.wallets(_:)` to show a subset or adjust the
-order shoppers see them in.
+Set `cartRequiresPickup` when an item is available only for pickup and `buyerSelectedPickup` when the buyer chooses pickup in your app. Show only Shop Pay in either case:
 
 ```swift
-// Display only Shop Pay
 AcceleratedCheckoutButtons(cartID: cartID)
-    .wallets([.shopPay])
-
-// Display Shop Pay first, then Apple Pay
-AcceleratedCheckoutButtons(cartID: cartID)
-    .wallets([.shopPay, .applePay])
+  .wallets(cartRequiresPickup || buyerSelectedPickup ? [.shopPay] : [.shopPay, .applePay])
 ```
 
 #### Modify the Apple Pay button type
