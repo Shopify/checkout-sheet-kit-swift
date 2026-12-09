@@ -70,4 +70,4 @@ https://github.com/Shopify/checkout-sheet-kit-swift/releases and click "Draft a 
 2. Use the same tag as the name for the version
 3. Document a full list of changes since the previous release, tagging merged pull requests where applicable, in the description box.
 4. Check "Set as the latest release" to ensure Swift Package Manager identifies this as the latest release.
-5. When ready, click "Publish release". This will ensure SPM can identity the latest version and it will kickstart the [CI process](https://github.com/Shopify/checkout-sheet-kit-swift/actions/workflows/deploy.yml) to publish a new version of the CocoaPod.
+5. When ready, click "Publish release". This makes the new tag available to Swift Package Manager (CocoaPods Trunk became read-only on December 2, 2026, so releases are no longer pushed to CocoaPods Trunk).
