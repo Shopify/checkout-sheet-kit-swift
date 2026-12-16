@@ -119,7 +119,7 @@ fi
 if [[ "$MODE" == "check" && "$SKIP_POD" == "false" ]]; then
     echo ""
     echo "🔍 Running CocoaPods lint..."
-    bundle exec pod lib lint --allow-warnings
+    pod lib lint --allow-warnings
     POD_STATUS=$?
 
     if [ $POD_STATUS -eq 0 ]; then
@@ -127,7 +127,7 @@ if [[ "$MODE" == "check" && "$SKIP_POD" == "false" ]]; then
     else
         echo "❌ CocoaPods lint exit status: $POD_STATUS"
         echo "❌ CocoaPods detected issues that need to be fixed."
-        echo "🔧 Run 'bundle exec pod lib lint --allow-warnings --verbose' for details"
+        echo "🔧 Run 'pod lib lint --allow-warnings --verbose' for details"
         exit 1
     fi
 fi
