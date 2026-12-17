@@ -13,10 +13,6 @@
 > - [ ] I have read and agree with the [Code of Conduct](https://github.com/shopify/checkout-sheet-kit-swift/blob/main/.github/CODE_OF_CONDUCT.md).
 > - [ ] I've updated the [README](https://github.com/shopify/checkout-sheet-kit-swift).
 >
-> _Releasing a new version of the kit?_
->
-> - [ ] I have bumped the version number in the [`podspec` file](https://github.com/Shopify/checkout-sheet-kit-swift/blob/main/ShopifyCheckoutKit.podspec#L2).
->
 > _Releasing a new major version?_
 >
 > - [ ] I have bumped the version number in the [README](https://github.com/Shopify/checkout-kit-swift/blob/main/README.md#packageswift).
