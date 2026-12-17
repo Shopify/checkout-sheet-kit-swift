@@ -58,8 +58,7 @@ mint bootstrap
 
 Open a pull request with the following changes:
 1. Bump the [package version](https://github.com/Shopify/checkout-sheet-kit-swift/blob/main/Sources/ShopifyCheckoutSheetKit/ShopifyCheckoutSheetKit.swift#L27)
-2. Bump the [podspec version](https://github.com/Shopify/checkout-sheet-kit-swift/blob/main/ShopifyCheckoutSheetKit.podspec#L2)
-3. Add an entry to the top of the [CHANGELOG](../CHANGELOG.md)
+2. Add an entry to the top of the [CHANGELOG](../CHANGELOG.md)
 
 Once you have merged a pull request with these changes, you will be ready to publish a new version.
 

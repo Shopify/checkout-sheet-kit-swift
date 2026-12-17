@@ -29,7 +29,7 @@
 - [Getting Started](#getting-started)
   - [Package.swift](#packageswift)
   - [Xcode](#xcode)
-  - [CocoaPods](#cocoapods)
+  - [CocoaPods (deprecated)](#cocoapods-deprecated)
 - [Programmatic Usage](#programmatic-usage)
 - [SwiftUI Usage](#swiftui-usage)
 - [Configuration](#configuration)
@@ -98,13 +98,14 @@ dependencies: [
 
 For more details on managing Swift Package dependencies in Xcode, please see [Apple's documentation](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app).
 
-### CocoaPods
+### CocoaPods (deprecated)
+
+> [!NOTE]
+> CocoaPods Trunk became read-only on December 2, 2026. Versions `<= 3.9.3` remain available on Trunk for existing integrations, but new releases require Swift Package Manager (`Package.swift` or Xcode above).
 
 ```ruby
 pod "ShopifyCheckoutSheetKit", "~> 3"
 ```
-
-For more information on CocoaPods, please see their [getting started guide](https://guides.cocoapods.org/using/getting-started.html).
 
 ## Programmatic Usage
 
